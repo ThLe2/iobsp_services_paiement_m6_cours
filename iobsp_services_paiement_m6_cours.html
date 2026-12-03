@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cours — Incidents et droits de la clientèle</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}
+.enc p,.cols p{margin:6px 0}.enc.ok{background:#F1F7F3;border-left-color:var(--ok)}.enc.ok .t{color:var(--ok)}
+.cols{display:grid;gap:14px;margin:16px 0}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.c4{grid-template-columns:repeat(4,1fr)}.cols.c5,.cols.c6{grid-template-columns:repeat(3,1fr)}
+.cols>div>.enc{margin:0;height:100%}.cols table{margin:0}
+p.src{font-size:12.5px;color:var(--gris-moyen);line-height:1.5}
+td,th{vertical-align:top}
+@media(max-width:760px){.cols.c2,.cols.c3,.cols.c4,.cols.c5,.cols.c6{grid-template-columns:1fr}}
+table.frise{table-layout:fixed;font-size:13px}.enc h3{margin:2px 0 8px;font-family:Georgia,serif;color:var(--prune-fonce);font-size:16px}
+.cols>div>.enc{margin:0}
+td:first-child{white-space:normal}td p,th p{margin:0}ul{padding-left:22px}li{margin:4px 0}</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">IOBSP Niveau 2 · Bloc 2<span>/</span>Journée 2 — Services de paiement<span>/</span>Module 6</div><h1>Incidents et droits de la clientèle</h1><p class="sous">Programme officiel — module B.3 · Durée estimée : 1 h · Journée 2 — Services de paiement</p></div></header>
+<main class="wrap">
+
+<div class="enc ok"><span class="t">OBJECTIFS DE LA SÉQUENCE</span><p>1. Dérouler le régime de l'opération non autorisée : notification, remboursement, franchise, délais.</p><p>2. Identifier ce qui prive le client de son droit au remboursement.</p><p>3. Restituer les plafonds de frais d'incidents et le dispositif clientèle fragile.</p><p>4. Connaître le droit au compte, la mobilité bancaire et les voies de recours.</p></div>
+<h2><span class="num">1</span>L'opération non autorisée — le cœur du sujet</h2>
+<p>C'est la matière la plus dense de la journée, et celle qui protège le plus fortement le client. Quatre articles suffisent à la tenir : L. 133-17, L. 133-18, L. 133-19, L. 133-24.</p>
+<table>
+
+<thead>
+<tr>
+<th><strong>Article</strong></th>
+<th><strong>Ce qu'il pose</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L. 133-17</td>
+<td>L'obligation de notification. L'utilisateur informe sans tarder son prestataire dès qu'il a connaissance de la perte, du vol, du détournement ou de toute utilisation non autorisée de son instrument ou des données qui lui sont liées.</td>
+</tr>
+<tr>
+<td>L. 133-18</td>
+<td>Le remboursement. Le prestataire rembourse le montant de l'opération non autorisée immédiatement après en avoir eu connaissance ou avoir été informé, et en tout état de cause au plus tard à la fin du PREMIER JOUR OUVRABLE SUIVANT. Il rétablit le compte dans l'état où il se serait trouvé si l'opération n'avait pas eu lieu — donc rembourse aussi les agios et frais d'incident induits. Exception : s'il a de bonnes raisons de soupçonner une fraude de l'utilisateur, il peut différer, en le signalant par écrit à la Banque de France.</td>
+</tr>
+<tr>
+<td>L. 133-19</td>
+<td>La franchise et ses exceptions. Voir ci-dessous.</td>
+</tr>
+<tr>
+<td>L. 133-24</td>
+<td>Le délai. L'utilisateur signale sans tarder, et au plus tard dans les 13 mois suivant la date de débit. Hors EEE : 70 jours, prolongeable contractuellement sans excéder 120 jours.</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="num">2</span>La franchise de 50 € — et les quatre cas où elle ne s'applique pas</h2>
+<p>En cas d'opération non autorisée consécutive à la perte ou au vol de l'instrument de paiement, le payeur supporte, avant la notification, les pertes liées à son utilisation, dans la limite de 50 €. C'est le principe. Mais il connaît des exceptions décisives, et ce sont elles qui font la différence dans un dossier réel.</p>
+<ul>
+<li><p>Aucune franchise si l'opération a été effectuée sans utilisation du dispositif de sécurité personnalisé. C'est le cas du paiement à distance avec les seules données de la carte, alors que celle-ci est restée en possession du client.</p></li>
+<li><p>Aucune franchise si l'instrument a été contrefait, ou si le payeur était encore en possession de son instrument au moment de l'opération.</p></li>
+<li><p>Aucune franchise si le prestataire n'a pas exigé une authentification forte (art. L. 133-44), sauf agissement frauduleux du payeur.</p></li>
+<li><p>Aucune conséquence financière après la notification (art. L. 133-20), sauf agissement frauduleux du payeur.</p></li>
+</ul>
+<div class="enc al"><span class="t">POINT DE VIGILANCE</span><h3>Le montant est de 50 €, pas de 150 €</h3><p>La franchise était de 150 € sous l'empire de la DSP1. Elle est passée à 50 € avec la DSP2, transposée par l'ordonnance du 9 août 2017. Or de très nombreux sites — y compris professionnels — citent encore 150 €. C'est un piège d'examen classique, et une erreur de conseil coûteuse pour un client.</p></div>
+<div class="enc"><span class="t">À RETENIR</span><h3>Ce qui prive le client de son droit au remboursement</h3><p>Deux choses, et deux seulement : l'agissement frauduleux du payeur, et le manquement intentionnel ou par négligence grave à ses obligations — notamment à celle de préserver la sécurité de son dispositif personnalisé, et à celle de notifier sans tarder. La charge de la preuve pèse sur le prestataire : c'est à la banque de démontrer la négligence grave, et l'utilisation du dispositif personnalisé ne suffit pas, en elle-même, à la prouver. La jurisprudence est abondante et exigeante envers les établissements — la Cour de cassation est revenue à plusieurs reprises, ces dernières années, sur les conditions du refus de remboursement.</p></div>
+<div class="enc ci"><span class="t">EXEMPLE</span><h3>Trois situations, trois réponses</h3><p>Le client a perdu sa carte et n'a pas fait opposition pendant trois jours : il supporte 50 € au maximum sur les opérations antérieures à l'opposition, et rien après — sauf si l'inaction caractérise une négligence grave, que la banque devra prouver. Le client a été débité à distance alors que sa carte n'a jamais quitté son portefeuille : aucune franchise, remboursement intégral, et pas d'authentification forte signifie remboursement même en cas de négligence, sauf fraude. Le client a communiqué son code à un « conseiller » au téléphone : la banque invoquera la négligence grave, et c'est elle qui devra l'établir ; la jurisprudence apprécie strictement, en tenant compte du degré de sophistication de la manœuvre.</p></div>
+<h2><span class="num">3</span>L'opération mal exécutée</h2>
+<p>Distincte de l'opération non autorisée : ici, le client a bien donné l'ordre, mais il a été mal exécuté — non exécuté, exécuté en retard, exécuté pour un montant erroné. Le prestataire du payeur est responsable de la bonne exécution jusqu'à la réception des fonds par le prestataire du bénéficiaire, et il doit restituer sans tarder le montant en rétablissant le compte. Le même délai de 13 mois s'applique au signalement.</p>
+<p>Un cas mérite d'être connu : si le client a donné un identifiant unique — l'IBAN — inexact, l'opération est réputée correctement exécutée. Le prestataire n'est pas responsable ; il doit seulement s'efforcer, sur demande et éventuellement contre frais, de récupérer les fonds. C'est tout l'intérêt de la vérification du bénéficiaire introduite le 9 octobre 2025 : elle réduit ce risque à la source.</p>
+<h2><span class="num">4</span>Les frais d'incidents — les plafonds à connaître</h2>
+<table>
+
+<thead>
+<tr>
+<th><strong>Frais</strong></th>
+<th><strong>Plafond</strong></th>
+<th><strong>Texte</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Commission d'intervention</strong></td>
+<td>8 € par opération et 80 € par mois.</td>
+<td>Art. R. 312-4-1 CMF</td>
+</tr>
+<tr>
+<td><strong>Commission d'intervention — bénéficiaires de l'offre spécifique et du droit au compte</strong></td>
+<td>4 € par opération et 20 € par mois.</td>
+<td>Art. R. 312-4-2 CMF</td>
+</tr>
+<tr>
+<td><strong>Rejet de chèque</strong></td>
+<td>30 € si le chèque est ≤ 50 € ; 50 € s'il est &gt; 50 €.</td>
+<td>Décret du 15 novembre 2007</td>
+</tr>
+<tr>
+<td><strong>Rejet de prélèvement</strong></td>
+<td>Plafonné au montant du prélèvement rejeté, dans la limite de 20 €.</td>
+<td>Décret du 15 novembre 2007</td>
+</tr>
+<tr>
+<td><strong>Saisie administrative à tiers détenteur</strong></td>
+<td>10 % du montant saisi, dans la limite de 100 €.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<div class="enc"><span class="t">À RETENIR</span><h3>La clientèle fragile</h3><p>La banque doit détecter la fragilité financière à partir de critères réglementaires — notamment une inscription au FCC depuis plus de trois mois consécutifs pour chèque impayé ou retrait de carte, ou le dépôt d'un dossier de surendettement déclaré recevable. Elle doit alors plafonner l'ensemble des frais d'incidents à 25 € par mois, et proposer l'offre spécifique clientèle fragile (OCF), facturée au maximum 3 € par mois. Avec l'OCF, le plafonnement des frais d'incidents descend à 20 € par mois et 200 € par an, et les commissions d'intervention à 4 € par opération et 20 € par mois. Ce sont des droits — pas des gestes commerciaux.</p></div>
+<h2><span class="num">5</span>Les droits d'accès et de mobilité</h2>
+<table>
+
+<thead>
+<tr>
+<th><strong>Droit</strong></th>
+<th><strong>Contenu</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Le droit au compte</td>
+<td>Toute personne domiciliée en France, dépourvue de compte de dépôt, qui s'est vu refuser l'ouverture d'un compte, peut saisir la Banque de France. Celle-ci désigne d'office un établissement, tenu d'ouvrir le compte et de fournir gratuitement les services bancaires de base : tenue de compte, carte à autorisation systématique, virements, prélèvements, relevés. L'interdiction bancaire ne prive donc jamais du droit au compte.</td>
+</tr>
+<tr>
+<td>La mobilité bancaire</td>
+<td>Le service d'aide à la mobilité est gratuit : sur mandat du client, la nouvelle banque se charge des formalités de transfert des virements et prélèvements récurrents auprès des émetteurs.</td>
+</tr>
+<tr>
+<td>L'information tarifaire</td>
+<td>Relevé annuel des frais, plaquette tarifaire, information préalable en cas de modification des conditions.</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="num">6</span>Les recours du client</h2>
+<p>Le chemin est gradué, et il faut savoir l'expliquer : d'abord le conseiller, puis le service réclamations de l'établissement, puis le médiateur bancaire — gratuit, saisi après une réclamation restée sans réponse satisfaisante, et qui rend un avis dans un délai encadré. Vient ensuite, le cas échéant, le juge.</p>
+<p>En parallèle, le client peut signaler un manquement à l'ACPR, qui contrôle les règles de bonne conduite, ou à la DGCCRF, qui contrôle les pratiques commerciales et l'information. Ces autorités ne tranchent pas le litige individuel : elles sanctionnent le professionnel.</p>
+<div class="enc"><span class="t">À RETENIR</span><h3>Ce que cette séquence dit de votre métier</h3><p>Vous n'exécutez aucune de ces opérations — vous n'êtes ni la banque ni l'établissement de paiement. Mais c'est vous que le client appellera le jour où il sera débité de 1 400 € alors que sa carte est dans sa poche. Savoir lui dire, en une phrase juste : « la loi impose à votre banque de vous rembourser immédiatement, au plus tard à la fin du premier jour ouvrable suivant, et vous n'avez aucune franchise à supporter puisque votre carte n'a pas quitté votre possession », c'est ce qui vous distingue. Et c'est de la conformité, pas du commerce.</p></div>
+<h2>L'essentiel de la séquence</h2>
+<ol type="1">
+<li><p>L. 133-18 : remboursement immédiat, au plus tard à la fin du premier jour ouvrable suivant, avec rétablissement du compte.</p></li>
+<li><p>L. 133-24 : signalement sans tarder, et au plus tard 13 mois après le débit dans l'EEE. Hors EEE : 70 jours, jusqu'à 120 par contrat.</p></li>
+<li><p>Franchise de 50 € en cas de perte ou de vol, avant notification. Aucune franchise sans usage du dispositif de sécurité personnalisé.</p></li>
+<li><p>Aucune conséquence financière après la notification, sauf agissement frauduleux.</p></li>
+<li><p>Seules la fraude et la négligence grave privent du remboursement — et c'est à la banque de les prouver.</p></li>
+<li><p>Commissions d'intervention : 8 € / 80 € ; 4 € / 20 € pour l'offre spécifique et le droit au compte.</p></li>
+<li><p>Clientèle fragile : plafond global de 25 € par mois ; 20 € par mois et 200 € par an avec l'OCF, facturée au maximum 3 € par mois.</p></li>
+</ol>
+<div class="enc"><span class="t">CE QUI TOMBE À L'EXAMEN</span><p>1. Le remboursement intervient au plus tard à la fin du premier jour ouvrable suivant le signalement.</p><p>2. 13 mois dans l'EEE, 70 jours hors EEE — prolongeable contractuellement jusqu'à 120 jours.</p><p>3. La franchise est de 50 €, jamais de 150 €.</p><p>4. Pas de franchise si l'opération a été faite sans le dispositif de sécurité personnalisé.</p><p>5. La charge de la preuve de la négligence grave pèse sur le prestataire.</p><p>6. 8 € / 80 € et 4 € / 20 € : les plafonds de commissions d'intervention.</p><p>7. L'interdiction bancaire ne prive pas du droit au compte.</p></div>
+<div class="enc ok"><span class="t">Et maintenant</span><p>Faites l&#x27;exercice d&#x27;entraînement du module : il porte sur les mêmes notions. Passez ensuite au QCM du module.</p></div>
+</main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
